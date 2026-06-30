@@ -32,9 +32,9 @@ A Full-Stack Network Automation Dashboard designed to monitor and provision Mikr
 
 ## 📸 Screenshots
 
-> **[GANTI TEKS INI]** Paste (Ctrl+V) Screenshot tampilan depan Web Dashboard kamu di sini.
+<img width="1634" height="1926" alt="Image" src="https://github.com/user-attachments/assets/21fb44e5-d3e9-40cb-aedd-ac2b3392c413" />
 
-> **[GANTI TEKS INI]** Paste (Ctrl+V) Screenshot saat pesan sukses Push Config berwarna hijau muncul di sini.
+<img width="1918" height="1025" alt="Image" src="https://github.com/user-attachments/assets/b5f150e8-a5b1-444e-abee-3d57e9ae0188" />
 
 ---
 *Developed by **famsenberg** as a personal portfolio project demonstrating NetDevOps capabilities.*
